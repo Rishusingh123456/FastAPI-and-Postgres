@@ -16,7 +16,7 @@ const EDITABLE_FIELDS = ['name', 'age', 'email', 'course', 'marks'];
 const STORAGE_KEY = 'registrar:settings:v1';
 const DEFAULT_API_URL = ['localhost', '127.0.0.1'].includes(location.hostname)
   ? 'http://127.0.0.1:8000'
-  : 'https://fastapi-and-postgres.onrender.com';
+  : 'https://fastapi-and-postgres-drtm.onrender.com';
 const DEFAULTS = Object.freeze({ baseUrl: DEFAULT_API_URL, demo: false, limit: 10 });
 const REQUEST_TIMEOUT = 10000;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
